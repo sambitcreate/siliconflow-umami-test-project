@@ -1,0 +1,5 @@
+{
+  "name": "SiliconFlow - CPU Visualizer",
+  "description": "An interactive 3D visualization of data processing within a modern multi-core CPU architecture using hardware acceleration.",
+  "requestFramePermissions": []
+}
